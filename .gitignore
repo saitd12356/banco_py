@@ -1,0 +1,6 @@
+.vercel
+Datos.csv
+informe_despliegue.docx
+captura_*.png
+__pycache__/
+*.py[cod]
