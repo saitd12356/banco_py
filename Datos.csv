@@ -1,0 +1,31 @@
+﻿id_transaccion;fecha;tipo;categoria;descripcion;monto_cop;saldo_cop;titular
+1;1/10/2026;Credito;Nomina;Deposito nomina;3200000;5700000;Juan Pérez
+2;3/10/2026;Debito;Vivienda;Pago arriendo;-1200000;4500000;Juan Pérez
+3;8/10/2026;Debito;Supermercado;Compra Exito;-185400;4314600;Juan Pérez
+4;15/10/2026;Credito;Nomina;Deposito nomina quincena;3200000;7514600;Juan Pérez
+5;20/10/2026;Debito;Servicios;Pago servicios EPM;-245800;7268800;Juan Pérez
+6;2/10/2026;Credito;Nomina;Pago salario mensual;4100000;5900000;María González
+7;4/10/2026;Debito;Tarjeta de credito;Pago tarjeta de credito;-850000;5050000;María González
+8;10/10/2026;Debito;Entretenimiento;Pago Netflix;-38900;5011100;María González
+9;18/10/2026;Credito;Transferencia;Transferencia recibida;250000;5261100;María González
+10;25/10/2026;Debito;Ropa;Compra Falabella;-420000;4841100;María González
+11;1/10/2026;Credito;Transferencia;Pago honorarios;2800000;3750000;Carlos Ramírez
+12;5/10/2026;Debito;Efectivo;Retiro cajero;-300000;3450000;Carlos Ramírez
+13;12/10/2026;Debito;Transporte;Compra Terpel;-150000;3300000;Carlos Ramírez
+14;19/10/2026;Credito;Reembolso;Deposito reembolso;45000;3345000;Carlos Ramírez
+15;26/10/2026;Debito;Tecnologia;Compra Alkosto;-899000;2446000;Carlos Ramírez
+16;2/10/2026;Credito;Nomina;Deposito nomina;2600000;3800000;Ana Torres
+17;6/10/2026;Debito;Supermercado;Compra Carulla;-138600;3661400;Ana Torres
+18;11/10/2026;Debito;Salud;Compra Farmatodo;-67500;3593900;Ana Torres
+19;14/10/2026;Credito;Intereses;Intereses cuenta de ahorros;12350;3606250;Ana Torres
+20;22/10/2026;Debito;Entretenimiento;Compra Cine Colombia;-64000;3542250;Ana Torres
+21;3/10/2026;Credito;Nomina;Deposito quincena 1;1900000;2500000;Luis Herrera
+22;7/10/2026;Debito;Domicilios;Compra Rappi;-52300;2447700;Luis Herrera
+23;16/10/2026;Debito;Servicios;Pago internet Claro;-129900;2317800;Luis Herrera
+24;18/10/2026;Credito;Nomina;Deposito quincena 2;1900000;4217800;Luis Herrera
+25;24/10/2026;Debito;Salud;Pago gimnasio;-110000;4107800;Luis Herrera
+26;1/10/2026;Credito;Transferencia;Transferencia recibida;1500000;4500000;Sofía Mendoza
+27;9/10/2026;Debito;Seguros;Cuota seguro;-85000;4415000;Sofía Mendoza
+28;17/10/2026;Debito;Supermercado;Compra D1;-94200;4320800;Sofía Mendoza
+29;21/10/2026;Credito;Transferencia;Transferencia cliente;800000;5120800;Sofía Mendoza
+30;28/10/2026;Debito;Comisiones;Cuota de manejo;-19500;5101300;Sofía Mendoza
