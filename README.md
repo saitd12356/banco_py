@@ -19,5 +19,5 @@ El archivo de prueba `Datos.csv` está incluido en Git, pero se excluye del desp
 ## Archivos
 
 - `index.html`: aplicación web publicada en Vercel.
-- `Sin título0.py`: versión original de escritorio; requiere `pandas`, `matplotlib` y un `Datos.csv` local, que no se incluye en el repositorio.
+- `analisis_financiero.py`: versión original de escritorio; requiere `pandas`, `matplotlib` y un `Datos.csv` local.
 - `.vercelignore`: excluye datos de prueba y archivos locales del despliegue.
